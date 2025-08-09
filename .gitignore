@@ -1,0 +1,10 @@
+# Python virtual environment
+venv/
+__pycache__/
+
+# Secret credentials file
+.env
+
+# Large generated data files
+recipe_index.faiss
+recipe_data.pkl

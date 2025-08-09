@@ -1,0 +1,8 @@
+flask
+pandas==2.1.4
+ibm-watson-machine-learning
+numpy==1.26.3
+faiss-cpu==1.7.4
+sentence-transformers==2.2.2
+python-dotenv
+gunicorn
